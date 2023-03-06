@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@700&display=swap');
+
+/* *{
+    border: 1px solid red;
+} */
+
+body {
+    background-color: #d9d9d9;
+    overflow-x: hidden;
+}
+
+header{
+    height: 80px;
+    width: 100%;
+    margin-top: -25px;
+    background-color: #044A97;
+}
+
+header img{
+    height: 75px;
+    position: relative;
+    float: left;
+    left: 1%;
+}
+
+header h1{
+    top: 15px;
+    text-align: center;
+    position: relative;
+    color: #fff;
+    letter-spacing: 10px;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+a:hover{
+    color: #fff;
+}
+
+h2{
+    position: absolute;
+    margin-top: 8px;
+    left: 5%;
+    color: white; 
+}
+
+.botaoSair {
+    margin-top: -40px;
+    right: 10%;
+    float: right;
+    position: relative;
+}
+
+.botaoSairr {
+    background-color: #961d1d;
+    width: 5rem;
+    color: rgba(255, 255, 255, 1);
+    font-family: 'Lato', sans-serif;
+    font-size: 1.7rem;
+    border: transparent;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    cursor: pointer;
+}
+
+.usuario {
+    float: left;
+    margin: -3rem 0 0 0.1rem;
+}
+
+.imagemUsuario {
+    position: relative;
+    width: 60px;
+    height: 60px;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    top: 0;
+    background-color: white;
+}
+
+.links {
+    position: relative;
+}
+
+
+#divBusca {
+    margin: 1rem;
+    float: right;
+    background-color: #d9d9d9;
+    border-radius: 15rem;
+    width: 92vh;
+}
+
+#txtBusca {
+    float: left;
+    background-color: transparent;
+    padding-left: 3rem;
+    font-size: 18px;
+    height: 32px;
+    width: 78.8vh;
+
+    border: none;
+
+    box-shadow: 0 0 0 0;
+    outline: 0;
+}
+
+
+/* MAIN */
+main {
+    text-align: center;
+    width: 98%;
+    margin: 17vh auto 0%;
+}
+.btn-primary{
+    background-color: #044A97;
+}
+.btn-danger{
+    background-color: #961d1d;
+}
+
+.btn-outline-secondary:hover{
+    background-color: #23782C;
+    border-color: #23782C;
+}
+
+.btn-check:active+.btn-outline-secondary, .btn-check:checked+.btn-outline-secondary, .btn-outline-secondary.active, .btn-outline-secondary.dropdown-toggle.show, .btn-outline-secondary:active {
+    color: #23782C;
+    background-color: #23782C;
+    border-color: #23782C;
+    background-image: url("../images/confirm.svg");
+    content: url("../images/confirm.svg");
+    height: 2.4rem;
+    width: 6.2rem;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: 30%;
+    background-position-x: center;
+    background-position-y: center;
+
+}
+
+
+
+.titulo {
+    font-size: 6vh;
+    margin-bottom: 2vh;
+}
+
+/* BARRA DE ROLAGEM DA DIV */
+.contTab {
+    background-color: #FFFF;
+    height: 58vh;
+    overflow-y: scroll;
+    text-align: center;
+    border-radius: 1rem;
+}
+
+.contTab::-webkit-scrollbar {
+    width: 10px;
+}
+
+.contTab::-webkit-scrollbar-thumb {
+    background-color: #393939;
+    border-radius: 20px;
+}
+/* ------------------------- */
+
+.table-responsive {
+    background-color: #FFFF;
+    text-align: center;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.table>:not(caption)>*>* {
+    padding: 0.5rem 0;
+}
+
+#button-addon2{
+    background-color: #23782C;
+    color: white;
+}
+#button-addon2:hover{
+    background-color: #113b16;
+}
+
+/* FOTO PERFIL */
+.image {
+    width: 10vh;
+    height: 10vh;
+}
+
+
+.fa-solid,
+.fas {
+    text-decoration: none;
+    color: #393939;
+    width: 20vh;
+    font-size: 6vh;
+
+}
+
+.fa-solid:hover, .fas:hover{
+    color: #000000;
+}
+
+.botaoEditar{
+    background-color: #25937F;
+    color: white;
+}
+.botaoEditar:hover{
+    background-color: #113f36;
+}
+
+.botaoApagar{
+    background-color: #961D1D;
+    color: white;
+}
+.botaoApagar:hover{
+    background-color: #470e0e;
+}
+
+
+@media screen and (min-width: 701px) and (max-width: 1200px) {
+    a {
+        color: #044A97;
+    }
+
+    header h2 {
+        left: 10%;
+        top: 8px;
+    }
+
+    header{
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 440px) {
+    body{
+        width: 100vw;
+    }
+
+    header h1{
+        top: 20px;
+    }
+
+    .usuario {
+        float: left;
+        margin: -2rem 0 0 0.1rem;
+    }
+
+    header h2{
+        display: none;
+    }
+
+    .botaoSair{
+        right: 6%;
+        margin-top: -25px;
+    }
+}
+
+
+
+
+
+
+
+/* REPONSIVIDADE -- MOBILE*/
+
+/*  */
+@media screen and (min-width: 200px) and (max-width: 700px){
+    html{
+        overflow-y: scroll;
+    }
+    
+    body{
+        background-color: #fff;
+        position: relative;
+    }
+    header h1{
+        top: 20px;
+    }
+
+    .usuario {
+        float: left;
+        margin: -2rem 0 0 0.1rem;
+    }
+
+    header h2{
+        display: none;
+    }
+
+    .botaoSair{
+        right: 2%;
+        margin-top: -25px;
+    }
+
+    .divisao{
+        display: none;
+    }
+
+
+    .container{
+        margin-top: -100px;
+    }
+
+    #dados{
+        text-align: center;
+    }
+
+    .col-6{
+        width: 90%;
+    }
+
+    .card-title{
+        top: 0;
+        left: 5%;
+    }
+
+    .card-body{
+        display: grid;
+    }
+
+    button{
+        top: -100px;
+        left: 1.5rem;
+    }
+    
+    .lMaior{
+        display: none;
+    }
+}
+
+@media screen and (min-width: 290px) and (max-width: 330px){
+    button{
+        left: 3rem;
+    }
+}
+
+@media screen and (min-width: 331px) and (max-width: 420px){
+    button{
+        left: 4.5rem;
+    }
+}

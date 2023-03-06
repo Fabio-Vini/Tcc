@@ -1,0 +1,329 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-size: 1rem;
+}
+
+body {
+    background-color: rgba(217.0000022649765, 217.0000022649765, 217.0000022649765, 1);
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+header{
+    height: 80px;
+    width: 100%;
+    margin-top: -25px;
+    background-color: #044A97;
+}
+
+header img{
+    height: 75px;
+    position: relative;
+    float: left;
+    left: 1%;
+}
+
+header h1{
+    top: 15px;
+    text-align: center;
+    position: relative;
+    color: #fff;
+    letter-spacing: 10px;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+a:hover{
+    color: #fff;
+}
+
+h2{
+    position: absolute;
+    margin-top: 12px;
+    left: 5%;
+    color: white; 
+}
+
+.botaoSair {
+    margin-top: -40px;
+    right: 1%;
+    float: right;
+    position: relative;
+}
+
+.botaoSairr {
+    background-color: #961d1d;
+    width: 5rem;
+    color: rgba(255, 255, 255, 1);
+    font-family: 'Lato', sans-serif;
+    font-size: 1.7rem;
+    border: transparent;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    cursor: pointer;
+}
+
+.usuario {
+    float: left;
+    margin: -3rem 0 0 0.1rem;
+}
+
+.imagemUsuario {
+    position: relative;
+    width: 60px;
+    height: 60px;
+}
+
+#caixa{
+    margin-left: 170;
+}
+
+.divisao {
+    position: absolute;
+    left: 0;
+    width: 100vh;
+    height: 100%;
+    z-index: -1;
+    background-color: #fff;
+    filter: drop-shadow(0px 14px 14px rgba(0, 0, 0, 0.25));
+}
+
+.card-title {
+    position: relative;
+    font-size: 1.8rem;
+    top: -30px;
+    left: -90px;
+}
+
+.btn-primary{
+    background-color: #044a97;
+}
+
+button {
+    background-color: rgba(35.01822933554649, 120.06249949336052, 43.522647991776466, 1);
+    width: 200px;
+    height: 60px;
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    position: relative;
+    left: 70px;
+    font-size: 32px;
+    border: transparent;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    cursor: pointer;
+}
+
+@media screen and (min-width: 800px) and (max-width: 1200px) {
+    header h1{
+        color: #044A97;
+    }
+
+    header h2{
+        left: 10%;
+    }
+}
+
+
+@media screen and (min-width: 1100px){
+    header .logo{
+        left: 3px;
+    }
+    
+    .divisao{
+        width: 50%;
+    }
+
+    .container{
+        margin-top: 90px;
+    }
+
+    .lMaior{
+        margin-top: 5%;
+    }
+
+    button{
+        top: -100px;
+    }
+}
+
+/* REPONSIVIDADE -- TABLET*/
+@media screen and (min-width: 1024px) and (max-width: 1050px){
+    body{
+        background-color: #fff;
+    }
+
+    header{
+        position: relative;
+    }
+
+    header .logo{
+        left: 2px;
+    }
+    
+    .container{
+        margin-top: 100px;
+        margin-left: 100px;
+    }
+
+    #dados{
+        margin-left: 4%;
+    }
+
+    .col-6{
+        width: 90%;
+    }
+
+    .card-title{
+        left: -100px;
+        top: 0; 
+    }
+
+    .card-body{
+        display: grid   ;
+    }
+
+    button{
+        top: -100px;
+        left: -30px;
+    }
+    
+    .lMaior, .divisao{
+        display: none;
+    }
+    
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    body{
+        background-color: #fff;
+    }
+    
+    .container{
+        margin-top: 50px;
+        margin-left: 100px;
+    }
+
+    #dados{
+        margin-left: 4%;
+    }
+
+    .col-6{
+        width: 90%;
+    }
+
+    .card-title{
+        left: -100px;
+        top: 0; 
+    }
+
+    .card-body{
+        display: grid   ;
+    }
+
+    button{
+        top: -100px;
+    }
+    
+    .lMaior, .divisao{
+        display: none;
+    }
+    
+}
+
+
+/* REPONSIVIDADE -- MOBILE*/
+
+/*  */
+@media screen and (min-width: 200px) and (max-width: 768px){
+    html{
+        overflow-y: scroll;
+    }
+    
+    body{
+        background-color: #fff;
+    }
+    header h1{
+        top: 20px;
+    }
+
+    .usuario {
+        float: left;
+        margin: -2rem 0 0 0.1rem;
+    }
+
+    header h2{
+        display: none;
+    }
+
+    .botaoSair{
+        right: 2%;
+        margin-top: -25px;
+    }
+
+    .divisao{
+        display: none;
+    }
+
+
+    .container{
+        margin-top: -100px;
+    }
+
+    #caixa{
+        margin-left: 10%;
+    }
+
+    #dados{
+        text-align: center;
+    }
+
+    .col-6{
+        width: 90%;
+    }
+
+    .card-title{
+        top: 0;
+        left: 5%;
+    }
+
+    .card-body{
+        display: grid;
+    }
+
+    button{
+        top: -100px;
+        left: 1.5rem;
+    }
+    
+    .lMaior{
+        display: none;
+    }
+}
+
+@media screen and (min-width: 290px) and (max-width: 330px){
+    button{
+        left: 3rem;
+    }
+}
+
+@media screen and (min-width: 331px) and (max-width: 420px){
+    button{
+        left: 4.5rem;
+    }
+}

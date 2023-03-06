@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@700&display=swap');
+/*/*{
+    /* font-family: 'Lato', sans-serif; */
+    /* border: #961D1D solid 1px; */
+/* }  */
+
+/* *{
+    border: 1px solid red;
+} */
+
+body {
+    background-color: #d9d9d9;
+}
+
+header{
+    height: 80px;
+    width: 100%;
+    margin-top: -25px;
+    background-color: #044A97;
+}
+
+header img{
+    height: 75px;
+    position: relative;
+    float: left;
+    left: 1%;
+}
+
+header h1{
+    top: 15px;
+    text-align: center;
+    position: relative;
+    color: #fff;
+    letter-spacing: 10px;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+h2{
+    display: none;
+}
+
+/* a{
+    text-decoration: none;
+    color: #fff;
+}
+
+a:hover{
+    color: #fff;
+} */
+
+/* h2{
+    position: absolute;
+    margin-top: -33px;
+    left: 8%;
+    color: white; 
+} */
+
+.botaoSair {
+    margin-top: -2.5%;
+    right: 1%;
+    float: right;
+    position: relative;
+}
+
+.botaoSairr {
+    background-color: #961d1d;
+    width: 5rem;
+    color: rgba(255, 255, 255, 1);
+    font-family: 'Lato', sans-serif;
+    font-size: 1.7rem;
+    border: transparent;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    cursor: pointer;
+}
+
+
+
+.usuario {
+    float: left;
+    margin: -3rem 0 0 0.1rem;
+}
+
+.imagemUsuario {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    top: 0;
+    background-color: white;
+}
+
+.links {
+    position: relative;
+    left: 1rem;
+    width: 90vh;
+}
+
+.link,.link2 {
+    width: 5rem;
+    padding: 0.5% 10%;
+    color: #313131;
+    background-color: #D9D9D9;
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    font-size: 30px;
+    border: transparent;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.link:hover{
+    color: rgba(255, 255, 255, 1);
+    background-color: #181818;
+    
+    
+}
+.link2:hover {
+    color: #313131;
+    background-color: #929191;
+    
+}
+
+.link{
+    color: rgba(255, 255, 255, 1);
+    background-color: #313131;
+}
+
+#divBusca {
+    margin: 1rem;
+    float: right;
+    background-color: #d9d9d9;
+    border-radius: 15rem;
+    width: 92vh;
+}
+
+#txtBusca {
+    float: left;
+    background-color: transparent;
+    padding-left: 3rem;
+    font-size: 18px;
+    height: 32px;
+    width: 78.8vh;
+
+    border: none;
+
+    box-shadow: 0 0 0 0;
+    outline: 0;
+}
+
+/* MAIN */
+main {
+    text-align: center;
+    width: 98%;
+    margin: 17vh auto 0%;
+}
+
+.titulo {
+    font-size: 6vh;
+    margin-bottom: 2vh;
+}
+
+/* TABELAS DIV */
+.table-responsive {
+    background-color: #FFFF;
+    text-align: center;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin: 2rem 0;
+}
+
+.nmProfTab{
+    background-color: #181818;
+    border-radius: 0.5rem;
+    width: 70%;
+    color: white;
+    text-align: center;
+    padding: 0.5rem;
+    cursor: pointer;    
+}
+.nmProfTab2{
+    background-color: #181818;
+    border-radius: 0.5rem;
+    width: 70%;
+    color: #f10b0b;
+    text-align: center;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+/* ------------------------- */
+
+.table>:not(caption)>*>* {
+    padding: 0.5rem 0;
+}
+
+#button-addon2{
+    background-color: #23782C;
+    color: white;
+}
+#button-addon2:hover{
+    background-color: #113b16;
+}
+
+/* FOTO PERFIL */
+.image {
+    width: 10vh;
+    height: 10vh;
+}
+
+
+.fa-solid,
+.fas {
+    text-decoration: none;
+    color: #393939;
+    width: 20vh;
+    font-size: 6vh;
+
+}
+
+.fa-solid:hover, .fas:hover{
+    color: #000000;
+}
+
+.botaoEditar{
+    background-color: #25937F;
+    color: white;
+}
+.botaoEditar:hover{
+    background-color: #113f36;
+}
+
+.botaoApagar{
+    background-color: #961D1D;
+    color: white;
+}
+.botaoApagar:hover{
+    background-color: #470e0e;
+}
+
+
+@media screen and (min-width: 701px) and (max-width: 1200px) {
+
+    header h2{
+        left: 10%;
+    }
+    
+    .usuario{
+        margin-top: -5%;
+    }
+
+    .botaoSair{
+        margin-top: -30px;
+        right: 5px;
+    }
+}
+
+
+@media screen and (min-width: 200px) and (max-width: 740px){
+    header h1{
+        top: 20px;
+    }
+    
+    h2{
+        display: none;
+    }
+
+    .usuario{
+        margin-top: -8%;
+    }
+    
+    .botaoSair{
+        margin-top: -20px;
+        right: 5px;
+    }
+
+    .links{
+        width: 20vh;
+    }
+}

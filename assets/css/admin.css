@@ -1,0 +1,295 @@
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@700&display=swap');
+
+        /* *{
+            border: 1px solid red;
+        } */
+
+        body {
+            background-color: #d9d9d9;
+        }
+
+        header{
+            height: 80px;
+            width: 100%;
+            background-color: #044A97;
+        }
+
+        header img{
+            height: 75px;
+            position: relative;
+            float: left;
+            left: 1%;
+        }
+
+        header h1{
+            top: 20px;
+            text-align: center;
+            position: relative;
+            color: #fff;
+            letter-spacing: 10px;
+            /* font-family: Arial, Helvetica, sans-serif; */
+        }
+
+        h2{
+            position: absolute;
+            margin-top: -2.5%;
+            left: 1%;
+            color: white; 
+        }
+
+        .botaoSair {
+            margin-top: -2.5%;
+            right: 1%;
+            float: right;
+            position: relative;
+        }
+
+        .botaoSairr {
+            background-color: #961d1d;
+            width: 5rem;
+            color: rgba(255, 255, 255, 1);
+            font-family: 'Lato', sans-serif;
+            font-size: 1.7rem;
+            border: transparent;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            cursor: pointer;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            top: 0;
+            background-color: white;
+        }
+
+        .links {
+            position: relative;
+            left: 1rem;
+            display: inline-table;
+        }
+
+        .link,.link2 {
+            background-color: #313131;
+            width: 5rem;
+            padding: 0.5% 10%;
+            color: rgba(255, 255, 255, 1);
+            font-family: 'Lato', sans-serif;
+            text-align: center;
+            font-size: 30px;
+            border: transparent;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .link:hover{
+            color: #313131;
+            background-color: #929191;
+
+
+        }
+        .link2:hover {
+            color: rgba(255, 255, 255, 1);
+            background-color: #181818;
+
+        }
+
+        .link{
+            background-color: #D9D9D9;
+            color: #313131;
+        }
+
+        #divBusca {
+            margin: 1rem;
+            float: right;
+            background-color: #d9d9d9;
+            border-radius: 15rem;
+            width: 92vh;
+        }
+
+        #txtBusca {
+            float: left;
+            background-color: transparent;
+            padding-left: 3rem;
+            font-size: 18px;
+            height: 32px;
+            border: none;
+            box-shadow: 0 0 0 0;
+            outline: 0;
+        }
+
+        #btnBusca {
+            border-radius: 15rem;
+
+            background-color: #313131;
+            border: none;
+            color: white;
+            color: white;
+            width: 5rem;
+            height: 2rem;
+
+        }
+
+        #imagemLupa {
+            width: 1.3rem;
+        }
+
+
+        /* MAIN */
+        main {
+            text-align: center;
+            width: 98%;
+            margin: 17vh auto 0%;
+        }
+
+        .titulo {
+            font-size: 6vh;
+            margin-bottom: 2vh;
+        }
+
+        /* BARRA DE ROLAGEM DA DIV */
+        .contTab {
+            background-color: #FFFF;
+            height: 58vh;
+            overflow-y: scroll;
+            text-align: center;
+            border-radius: 1rem;
+        }
+
+        .contTab::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        .contTab::-webkit-scrollbar-thumb {
+            background-color: #393939;
+            /* color of the scroll thumb */
+            border-radius: 20px;
+        }
+        /* ------------------------- */
+
+        .table>:not(caption)>*>* {
+            padding: -5rem 0;
+        }
+
+        #button-addon2{
+            background-color: #23782C;
+            color: white;
+        }
+        #button-addon2:hover{
+            background-color: #113b16;
+        }
+
+        /* FOTO PERFIL */
+        .image {
+            width: 10vh;
+            height: 10vh;
+        }
+
+
+        .fa-solid,
+        .fas {
+            text-decoration: none;
+            color: #393939;
+            width: 20vh;
+            font-size: 6vh;
+
+        }
+
+        .fa-solid:hover, .fas:hover{
+            color: #000000;
+        }
+
+        .botaoEditar{
+            background-color: #044a97;
+            color: white;
+        }
+        .botaoEditar:hover{
+            background-color: #032a53;
+        }
+
+        .botaoApagar{
+            background-color: #961D1D;
+            color: white;
+        }
+        .botaoApagar:hover{
+            background-color: #470e0e;
+        }
+
+        @media screen and (max-width: 430px) {
+            body{
+                width: 100vw;
+                overflow-x: hidden;
+            }
+            .botaoSair{
+                right: 6%;
+                margin-top: -6%;
+            }
+
+            .links{
+                display: inline-flex;
+                left: 1%;
+            }
+
+            .link, .link2{
+                font-size: 25px;
+            }
+
+            .link{
+                width: 120px;
+                height: 35px;
+            }
+
+            .link2{
+                position: absolute;
+                width: 150px;
+                height: 35px;
+                left: 100%;
+            }
+
+            #divBusca{
+                margin: 1rem 1rem 1rem 0.5rem;
+            }
+        }
+
+        @media screen and (min-width: 200px) and (max-width: 740px){
+            header h1{
+                top: 20px;
+            }
+
+            
+            .botaoSair{
+                margin-top: -25px;
+                right: 5px;
+            }
+        
+            .links{
+                width: 20vh;
+            }
+        }
+        
+        @media screen and (min-width: 200px) and (max-width: 420px){
+            header h1{
+                float: left;
+                left: 5%;
+                top:  25px;
+            }
+            
+            h2{
+                display: none;
+            }
+        
+            .botaoSair{
+                margin-top: 18px;
+            }
+        
+            .links{
+                width: 20vh;
+            }
+        }
